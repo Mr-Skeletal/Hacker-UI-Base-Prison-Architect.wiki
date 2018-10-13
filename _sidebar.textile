@@ -1,10 +1,10 @@
 *Functions*
-* .newEle
-* .batchEle
-* .editAt
-* .del
-* .relocate
+  * .newEle
+  * .batchEle
+  * .editAt
+  * .del
+  * .relocate
 
 *Properties*
-* .RecoverOld
-* .UID
+  * .RecoverOld
+  * .UID
