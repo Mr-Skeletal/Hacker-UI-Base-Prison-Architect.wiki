@@ -74,13 +74,13 @@ This spawns the UIStarter object _(An object needed for every UI)_ The rest of t
 
 Notice how this works sort of like a function. That is because Prison Architect wont allow you to pass functions nor arrays through as properties. A workaround for this is to set each asking value of a function as a property of the object. and use set a value as true when you want it to start a function. This is the main reason why your forced to use a timing based system when making UIs
 
-**posX/posY is the position of the element
+posX/posY is the position of the element
 
 ele is the element wanting to be spawned
 
 termText is the text you want to put into the caption element
 
-and finally newEle tells the UIStarter that you want a newElement** 
+and finally newEle tells the UIStarter that you want a newElement
 
 _(The bools relating to functions are to set to false afterwards so you can set it back to true any time you want to call a function)_
 
